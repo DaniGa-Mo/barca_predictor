@@ -53,5 +53,14 @@ El modelo mejorado prioriza F1-macro y calibración de probabilidades sobre accu
 
 3 páginas en Power BI: Resumen Ejecutivo (proyección de temporada), Análisis Partido a Partido (calendario y probabilidades del Barça), Métricas del Modelo (matriz de confusión, calibración, feature importance).
 
+### Página 1 — Resumen Ejecutivo
+![Resumen Ejecutivo](assets/screenshots/pagina1_resumen.png)
+
+### Página 2 — Análisis Partido a Partido
+![Calendario y Predicciones](assets/screenshots/pagina2_calendario.png)
+
+### Página 3 — Métricas del Modelo
+![Métricas del Modelo](assets/screenshots/pagina3_metricas.png)
+
 ---
 *Proyecto de portafolio — Daniel Gallardo Monsalves*
