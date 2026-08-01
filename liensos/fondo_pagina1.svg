@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0E17;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#121824;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="barca_header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#004D98;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#10182B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A50044;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="card_glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1B2537;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#141B29;stop-opacity:1" />
+    </linearGradient>
+
+    <filter id="soft_shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+
+    <pattern id="diagonal_texture" width="40" height="40" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#FFFFFF" stroke-opacity="0.02" stroke-width="20"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg_dark)"/>
+  <rect width="1280" height="720" fill="url(#diagonal_texture)"/>
+
+  <rect x="0" y="0" width="6" height="720" fill="#EDBB00"/>
+
+  <rect x="25" y="20" width="1230" height="68" rx="12" fill="url(#barca_header)" filter="url(#soft_shadow)"/>
+  <rect x="25" y="84" width="1230" height="3" fill="#EDBB00"/>
+
+  <circle cx="1195" cy="54" r="28" fill="#0A0E17" stroke="#EDBB00" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="1195" y="49" font-family="'Segoe UI', sans-serif" font-size="8" fill="#94A3B8" text-anchor="middle">ESCUDO</text>
+  <text x="1195" y="60" font-family="'Segoe UI', sans-serif" font-size="8" fill="#94A3B8" text-anchor="middle">OFICIAL</text>
+
+  <text x="50" y="52" font-family="'Segoe UI', Roboto, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.4">
+    FC BARCELONA
+  </text>
+  <text x="50" y="72" font-family="'Segoe UI', sans-serif" font-size="12" fill="#EDBB00" letter-spacing="0.3">
+    PRONÓSTICO DE TEMPORADA · LALIGA 2026-2027
+  </text>
+  <text x="1150" y="42" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8" text-anchor="end">
+    MODELO XGBOOST + MONTE CARLO
+  </text>
+  <text x="1150" y="58" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94A3B8" text-anchor="end">
+    10,000 SIMULACIONES
+  </text>
+
+  <g filter="url(#soft_shadow)">
+    <rect x="25" y="105" width="390" height="130" rx="12" fill="url(#card_glow)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="25" y="105" width="4" height="130" fill="#004D98"/>
+  </g>
+  <text x="48" y="132" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#94A3B8" letter-spacing="0.5">PUNTOS PROYECTADOS BARÇA</text>
+
+  <g filter="url(#soft_shadow)">
+    <rect x="445" y="105" width="390" height="130" rx="12" fill="url(#card_glow)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="445" y="105" width="4" height="130" fill="#EDBB00"/>
+  </g>
+  <text x="468" y="132" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#94A3B8" letter-spacing="0.5">PROBABILIDAD DE TÍTULO</text>
+
+  <g filter="url(#soft_shadow)">
+    <rect x="865" y="105" width="390" height="130" rx="12" fill="url(#card_glow)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="865" y="105" width="4" height="130" fill="#A50044"/>
+  </g>
+  <text x="888" y="132" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#94A3B8" letter-spacing="0.5">PROBABILIDAD CHAMPIONS (TOP 4)</text>
+
+  <g filter="url(#soft_shadow)">
+    <rect x="25" y="255" width="600" height="440" rx="12" fill="#111723" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+  <rect x="25" y="255" width="600" height="42" rx="12" fill="#161F30"/>
+  <rect x="25" y="285" width="600" height="12" fill="#161F30"/>
+  <text x="45" y="281" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E2E8F0" letter-spacing="0.3">
+    DISTRIBUCIÓN DE PUNTOS FINALES
+  </text>
+
+  <g filter="url(#soft_shadow)">
+    <rect x="655" y="255" width="600" height="440" rx="12" fill="#111723" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+  <rect x="655" y="255" width="600" height="42" rx="12" fill="#161F30"/>
+  <rect x="655" y="285" width="600" height="12" fill="#161F30"/>
+  <text x="675" y="281" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E2E8F0" letter-spacing="0.3">
+    CARRERA POR EL TÍTULO
+  </text>
+
+  <text x="45" y="710" font-family="'Segoe UI', sans-serif" font-size="9" fill="#3D4859">
+    Proyecto de portafolio · Datos: Football-Data.co.uk + Understat · Actualizado julio 2026
+  </text>
+</svg>

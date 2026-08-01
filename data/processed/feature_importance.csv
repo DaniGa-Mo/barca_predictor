@@ -1,0 +1,16 @@
+feature,importancia
+diff_elo,0.18830822
+elo_visitante,0.088580444
+elo_local,0.07564363
+diff_xg_forma,0.06930278
+forma_local_en_casa_ultimos_5,0.06284626
+xg_visitante_ultimos_5,0.05828688
+descanso_visitante,0.053737897
+forma_visitante_ultimos_5,0.05319098
+xg_contra_visitante_ultimos_5,0.052777205
+xg_local_ultimos_5,0.05084714
+forma_local_ultimos_5,0.050049152
+forma_visitante_fuera_ultimos_5,0.050024945
+xg_contra_local_ultimos_5,0.050017305
+descanso_local,0.048817433
+diff_descanso,0.04756982
